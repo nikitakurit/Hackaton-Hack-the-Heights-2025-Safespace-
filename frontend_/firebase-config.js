@@ -5,4 +5,5 @@ export const firebaseConfig = {
   storageBucket: "project.appspot.com",
   appId: "APP_ID"
 };
-export const BACKEND_URL = "http://1.1.1.1"; // your FastAPI server
+
+export const BACKEND_URL = "http://127.0.0.1:8000"; // FastAPI server
